@@ -1,6 +1,6 @@
 {
   "name": "admin.sc-voice.net",
-  "version": "0.73.1023",
+  "version": "0.73.1024",
   "private": true,
   "scripts": {
     "dev": "vite",
